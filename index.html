@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jorge Mares · Desarrollador de Software</title>
+<meta name="description" content="Jorge Mares, desarrollador de software full stack. Páginas web, sistemas a la medida y apps para negocios en México.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#">JM<span>.</span></a>
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#stack">Tecnologías</a>
+    <a class="btn small" href="#contacto">Contáctame</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="tag">Disponible para proyectos freelance</p>
+  <h1>Hola, soy <span class="grad">Jorge Mares</span><br>Desarrollador de Software Full Stack</h1>
+  <p class="lead">Construyo páginas web, sistemas administrativos y apps móviles que resuelven problemas reales de negocios: citas, inventarios, ventas, membresías y entrega segura de documentos.</p>
+  <div class="cta">
+    <a class="btn" href="#contacto">Cotiza tu proyecto</a>
+    <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>¿Qué puedo hacer por tu negocio?</h2>
+  <div class="grid three">
+    <div class="card"><h3>Páginas web</h3><p>Sitios rápidos, adaptados a celular y listos para Google. Ideales para consultorios, restaurantes, tiendas y profesionistas.</p></div>
+    <div class="card"><h3>Sistemas a la medida</h3><p>Paneles administrativos con usuarios, roles, reportes en PDF/Excel y gráficas: inventarios, membresías, citas, ventas.</p></div>
+    <div class="card"><h3>Apps y automatización</h3><p>Apps móviles con React Native e integraciones con IA, notificaciones por SMS/correo y despliegue en la nube.</p></div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <h2>Proyectos destacados</h2>
+  <div class="grid two">
+    <article class="card project featured">
+      <span class="badge">Hackatón Nerdearla 2026</span>
+      <h3>EIRA · Entrega segura de resultados médicos</h3>
+      <p>Plataforma para una asociación civil que reemplaza el envío de resultados de Papanicolaou por WhatsApp. Roles (laboratorio, médico, promotora), enlaces de un solo uso con código OTP, firma digital, bitácora auditable y huella SHA-256 de cada PDF.</p>
+      <ul class="tech"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>Docker</li><li>AWS EC2</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/eira-resultados" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">E-commerce</span>
+      <h3>Tienda de piezas de computadora</h3>
+      <p>Tienda en línea con catálogo, carrito, armador de PC, rastreo de pedidos, facturación y panel de administración de productos, pedidos y usuarios.</p>
+      <ul class="tech"><li>React</li><li>Vite</li><li>Tailwind</li><li>Firebase</li></ul>
+      <div class="links"><a href="https://maresdevops.github.io/sistema-piezas/" target="_blank" rel="noopener">Demo</a><a href="https://github.com/MaresDevOps/sistema-piezas" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">Sistema administrativo</span>
+      <h3>Sistema Gym · Titanes</h3>
+      <p>Administración completa de gimnasio: miembros, membresías con vencimiento automático, visitas por día, gráficas de ingresos y exportación a Excel/PDF.</p>
+      <ul class="tech"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li><li>Chart.js</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/Sistema-Gym" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">App móvil</span>
+      <h3>App-Fit</h3>
+      <p>App de entrenamiento personalizado: eliges tu deporte y objetivo (volumen, definición, mantenimiento) y genera tu rutina diaria con seguimiento.</p>
+      <ul class="tech"><li>React Native</li><li>Expo</li><li>TypeScript</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/App-Fit" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">IoT + Escritorio</span>
+      <h3>Smart Parking System</h3>
+      <p>Sistema de estacionamiento inteligente con sensores Arduino, lectura de placas (OCR) por cámara, zonas, reservas y dashboard de estadísticas.</p>
+      <ul class="tech"><li>Java</li><li>Swing</li><li>Arduino</li><li>OCR</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/SmartParkingSystem" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">IA</span>
+      <h3>Centinela · Mantenimiento de flota con IA</h3>
+      <p>Agente de IA para monitorear el estado de unidades de una flota de transporte y anticipar mantenimientos.</p>
+      <ul class="tech"><li>JavaScript</li><li>IA</li><li>HTML/CSS</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/Agente-IA-mantenimiento" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">React</span>
+      <h3>Dashboard de Misiones Espaciales</h3>
+      <p>Aplicación React con rutas protegidas, consumo de API y cuenta regresiva de lanzamientos.</p>
+      <ul class="tech"><li>React</li><li>Vite</li><li>Vercel</li></ul>
+      <div class="links"><a href="https://proyecto-final-six-swart.vercel.app" target="_blank" rel="noopener">Demo</a><a href="https://github.com/MaresDevOps/proyecto-final" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card project">
+      <span class="badge">UI</span>
+      <h3>NexGen Dashboard</h3>
+      <p>Panel administrativo con estilo glassmorphism, modo oscuro, animaciones y gráficas interactivas.</p>
+      <ul class="tech"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Chart.js</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/DashBoard-Inovador" target="_blank" rel="noopener">Código</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="stack">
+  <h2>Tecnologías</h2>
+  <ul class="stack">
+    <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>React Native</li><li>Node.js</li><li>Tailwind CSS</li><li>PHP</li><li>Java</li><li>C</li><li>MySQL</li><li>PostgreSQL</li><li>Prisma</li><li>Firebase</li><li>Docker</li><li>AWS</li><li>Git / GitHub</li>
+  </ul>
+</section>
+
+<section id="contacto" class="contact">
+  <h2>¿Tienes un proyecto en mente?</h2>
+  <p class="lead">Cuéntame qué necesitas y te respondo con una propuesta y un presupuesto sin compromiso.</p>
+  <div class="cta">
+    <a class="btn" href="mailto:maresj1411@gmail.com?subject=Proyecto%20web">maresj1411@gmail.com</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/jorge-mares-212625414/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/MaresDevOps" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Jorge Mares · Estudiante de Ingeniería en Desarrollo de Software · UT Tecámac</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
