@@ -3,14 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jorge Mares · Desarrollador de Software</title>
-<meta name="description" content="Jorge Mares, desarrollador de software full stack. Páginas web, sistemas a la medida y apps para negocios en México.">
+<title>Jorge Mares · Desarrollador de Software Full Stack</title>
+<meta name="description" content="Jorge Mares, desarrollador de software full stack en México. Sistemas web, APIs y apps móviles con TypeScript, React, Next.js, NestJS y Kotlin.">
+<meta property="og:title" content="Jorge Mares · Desarrollador de Software Full Stack">
+<meta property="og:description" content="Sistemas web, APIs y apps móviles que resuelven problemas reales.">
+<meta property="og:image" content="https://maresdevops.github.io/assets/911/dashboard.webp">
+<meta name="theme-color" content="#070a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav">
-  <a class="logo" href="#">JM<span>.</span></a>
-  <nav>
+<div class="progress" id="progress"></div>
+<div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="gridbg"></div></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#inicio">JM<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Abrir menú"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#sobre-mi">Sobre mí</a>
     <a href="#servicios">Servicios</a>
     <a href="#proyectos">Proyectos</a>
     <a href="#stack">Tecnologías</a>
@@ -18,112 +30,178 @@
   </nav>
 </header>
 
-<section class="hero">
-  <p class="tag">Disponible para proyectos freelance</p>
-  <h1>Hola, soy <span class="grad">Jorge Mares</span><br>Desarrollador de Software Full Stack</h1>
-  <p class="lead">Construyo páginas web, sistemas administrativos y apps móviles que resuelven problemas reales de negocios: citas, inventarios, ventas, membresías y entrega segura de documentos.</p>
-  <div class="cta">
-    <a class="btn" href="#contacto">Cotiza tu proyecto</a>
-    <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-text">
+    <p class="tag reveal"><span class="dot"></span>Disponible para freelance y prácticas profesionales</p>
+    <h1 class="reveal">Jorge Mares<br><span class="grad">Desarrollador Full Stack</span></h1>
+    <p class="typed reveal"><span class="mono">&gt;</span> Construyo <span id="typed"></span><span class="caret">|</span></p>
+    <p class="lead reveal">Estudiante de Ingeniería en Desarrollo de Software en la UT Tecámac. Desarrollo sistemas web, APIs y apps móviles de principio a fin: desde la base de datos hasta el despliegue con Docker y la nube.</p>
+    <div class="cta reveal">
+      <a class="btn" href="#contacto">Cotiza tu proyecto</a>
+      <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+    </div>
+    <div class="stats reveal">
+      <div><b data-count="8">0</b><span>+ proyectos</span></div>
+      <div><b data-count="20">0</b><span>+ tecnologías</span></div>
+      <div><b data-count="1">0</b><span>hackatón</span></div>
+    </div>
+  </div>
+  <div class="hero-card reveal" id="tilt">
+    <div class="window">
+      <div class="bar"><i></i><i></i><i></i><span>jorge.ts</span></div>
+<pre><code><span class="k">const</span> <span class="v">jorge</span> = {
+  rol: <span class="s">"Full Stack Developer"</span>,
+  ubicación: <span class="s">"México"</span>,
+  frontend: [<span class="s">"React"</span>, <span class="s">"Next.js"</span>, <span class="s">"Tailwind"</span>],
+  backend: [<span class="s">"NestJS"</span>, <span class="s">"Node.js"</span>, <span class="s">"PostgreSQL"</span>],
+  móvil: [<span class="s">"Kotlin"</span>, <span class="s">"React Native"</span>],
+  infra: [<span class="s">"Docker"</span>, <span class="s">"AWS"</span>, <span class="s">"Linux"</span>],
+  disponible: <span class="k">true</span>,
+};</code></pre>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>TypeScript</span><span>React</span><span>Next.js</span><span>NestJS</span><span>Node.js</span><span>Kotlin</span><span>PostgreSQL</span><span>PostGIS</span><span>Socket.IO</span><span>Docker</span><span>AWS</span><span>Tailwind CSS</span><span>Prisma</span><span>Asterisk</span><span>React Native</span><span>PHP</span><span>MySQL</span><span>Git</span>
+  <span>TypeScript</span><span>React</span><span>Next.js</span><span>NestJS</span><span>Node.js</span><span>Kotlin</span><span>PostgreSQL</span><span>PostGIS</span><span>Socket.IO</span><span>Docker</span><span>AWS</span><span>Tailwind CSS</span><span>Prisma</span><span>Asterisk</span><span>React Native</span><span>PHP</span><span>MySQL</span><span>Git</span>
+</div></div>
+
+<section id="sobre-mi">
+  <p class="eyebrow reveal">01 · Sobre mí</p>
+  <h2 class="reveal">Software que resuelve problemas reales</h2>
+  <div class="about">
+    <p class="reveal">Me enfoco en construir sistemas completos y funcionales, no solo pantallas. He desarrollado desde una plataforma de despacho de emergencias con llamadas en tiempo real hasta una solución para entregar resultados médicos de forma segura, presentada en el Hackatón Nerdearla 2026.</p>
+    <p class="reveal">Me interesan los sistemas en tiempo real, la seguridad de datos y la infraestructura en la nube. Trabajo con buenas prácticas: control de versiones, roles y permisos, bitácoras auditables y despliegues reproducibles con Docker.</p>
+    <ul class="facts reveal">
+      <li><b>Formación</b>Ing. en Desarrollo de Software · UT Tecámac</li>
+      <li><b>Ubicación</b>México · remoto, híbrido o presencial</li>
+      <li><b>Enfoque</b>Tiempo real · seguridad de datos · nube</li>
+    </ul>
   </div>
 </section>
 
 <section id="servicios">
-  <h2>¿Qué puedo hacer por tu negocio?</h2>
+  <p class="eyebrow reveal">02 · Servicios</p>
+  <h2 class="reveal">¿Qué puedo hacer por tu negocio?</h2>
   <div class="grid three">
-    <div class="card"><h3>Páginas web</h3><p>Sitios rápidos, adaptados a celular y listos para Google. Ideales para consultorios, restaurantes, tiendas y profesionistas.</p></div>
-    <div class="card"><h3>Sistemas a la medida</h3><p>Paneles administrativos con usuarios, roles, reportes en PDF/Excel y gráficas: inventarios, membresías, citas, ventas.</p></div>
-    <div class="card"><h3>Apps y automatización</h3><p>Apps móviles con React Native e integraciones con IA, notificaciones por SMS/correo y despliegue en la nube.</p></div>
+    <div class="card service reveal"><div class="ico">&lt;/&gt;</div><h3>Páginas y aplicaciones web</h3><p>Sitios rápidos, adaptados a celular y optimizados para Google. Ideales para consultorios, restaurantes, tiendas y profesionistas.</p></div>
+    <div class="card service reveal"><div class="ico">⚙</div><h3>Sistemas a la medida y APIs</h3><p>Paneles administrativos con usuarios, roles, reportes en PDF/Excel y gráficas: inventarios, membresías, citas y ventas.</p></div>
+    <div class="card service reveal"><div class="ico">▣</div><h3>Apps móviles y tiempo real</h3><p>Apps Android nativas en Kotlin o multiplataforma con React Native, GPS, notificaciones y comunicación en tiempo real.</p></div>
   </div>
+  <ol class="process">
+    <li class="reveal"><b>1</b><h4>Diagnóstico</h4><p>Entiendo tu problema y los objetivos del proyecto.</p></li>
+    <li class="reveal"><b>2</b><h4>Propuesta</h4><p>Alcance, tiempos y presupuesto claros desde el inicio.</p></li>
+    <li class="reveal"><b>3</b><h4>Desarrollo</h4><p>Avances frecuentes para que veas el progreso.</p></li>
+    <li class="reveal"><b>4</b><h4>Entrega</h4><p>Despliegue, capacitación y soporte posterior.</p></li>
+  </ol>
 </section>
 
 <section id="proyectos">
-  <h2>Proyectos destacados</h2>
-  <div class="grid two">
-    <article class="card project featured">
-      <span class="badge">Nuevo · Sistema de emergencias</span>
+  <p class="eyebrow reveal">03 · Proyectos</p>
+  <h2 class="reveal">Proyectos destacados</h2>
+
+  <article class="showcase reveal">
+    <div class="gallery">
+      <div class="frame">
+        <img id="shot" src="assets/911/dashboard.webp" alt="Dashboard del Sistema 911" width="1280" height="720">
+      </div>
+      <div class="thumbs" id="thumbs">
+        <button class="active" data-src="assets/911/dashboard.webp" data-alt="Dashboard del Sistema 911">Dashboard</button>
+        <button data-src="assets/911/mapa.webp" data-alt="Mapa táctico del Sistema 911">Mapa táctico</button>
+        <button data-src="assets/911/unidades.webp" data-alt="Unidades en campo del Sistema 911">Unidades</button>
+        <button data-src="assets/911/llamadas.webp" data-alt="Registro de llamadas del Sistema 911">Llamadas</button>
+        <button data-src="assets/911/reportes.webp" data-alt="Reportes del Sistema 911">Reportes</button>
+      </div>
+    </div>
+    <div class="info">
+      <span class="badge">Proyecto principal · Tiempo real</span>
       <h3>Sistema 911 · Despacho de emergencias (CAD)</h3>
-      <p>Plataforma para centralizar llamadas, registrar incidentes y coordinar ambulancias, patrullas y bomberos. Consola web con mapa táctico, telefonía SIP/WebRTC integrada, roles, bitácora y eventos en tiempo real, más una app Android para que las unidades acepten despachos, cambien su estado y envíen su GPS.</p>
+      <p>Plataforma para centralizar llamadas, registrar incidentes y coordinar ambulancias, patrullas y bomberos. Incluye consola web con mapa táctico, telefonía SIP/WebRTC integrada, roles, bitácora y eventos en tiempo real, además de una app Android para que las unidades acepten despachos, cambien su estado y envíen su GPS.</p>
       <ul class="tech"><li>NestJS</li><li>React</li><li>TypeScript</li><li>PostgreSQL + PostGIS</li><li>Socket.IO</li><li>Asterisk</li><li>Kotlin</li><li>Docker</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/Sistema-911" target="_blank" rel="noopener">Código (consola y API)</a><a href="https://github.com/MaresDevOps/unidades-911" target="_blank" rel="noopener">Código (app Android)</a></div>
-    </article>
-    <article class="card project featured">
+      <div class="links">
+        <a class="btn small" href="https://sistema911.13.185.64.52.sslip.io/login" target="_blank" rel="noopener">Ver demo</a>
+        <a class="btn small ghost" href="https://github.com/MaresDevOps/Sistema-911" target="_blank" rel="noopener">Consola y API</a>
+        <a class="btn small ghost" href="https://github.com/MaresDevOps/unidades-911" target="_blank" rel="noopener">App Android</a>
+      </div>
+      <p class="note">Proyecto de demostración con datos ficticios; no es un servicio oficial de emergencias.</p>
+    </div>
+  </article>
+
+  <div class="grid two projects">
+    <article class="card project reveal">
       <span class="badge">Hackatón Nerdearla 2026</span>
       <h3>EIRA · Entrega segura de resultados médicos</h3>
-      <p>Plataforma para una asociación civil que reemplaza el envío de resultados de Papanicolaou por WhatsApp. Roles (laboratorio, médico, promotora), enlaces de un solo uso con código OTP, firma digital, bitácora auditable y huella SHA-256 de cada PDF.</p>
-      <ul class="tech"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>Docker</li><li>AWS EC2</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/eira-resultados" target="_blank" rel="noopener">Código</a></div>
+      <p>Reemplaza el envío de resultados de Papanicolaou por WhatsApp. Roles (laboratorio, médico, promotora), enlaces de un solo uso con OTP, firma digital, bitácora auditable, cifrado AES-256-GCM y huella SHA-256 de cada PDF.</p>
+      <ul class="tech"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>Docker</li><li>AWS EC2</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/eira-resultados" target="_blank" rel="noopener">Código →</a></div>
     </article>
-    <article class="card project">
+    <article class="card project reveal">
       <span class="badge">E-commerce</span>
       <h3>Tienda de piezas de computadora</h3>
       <p>Tienda en línea con catálogo, carrito, armador de PC, rastreo de pedidos, facturación y panel de administración de productos, pedidos y usuarios.</p>
       <ul class="tech"><li>React</li><li>Vite</li><li>Tailwind</li><li>Firebase</li></ul>
-      <div class="links"><a href="https://maresdevops.github.io/sistema-piezas/" target="_blank" rel="noopener">Demo</a><a href="https://github.com/MaresDevOps/sistema-piezas" target="_blank" rel="noopener">Código</a></div>
+      <div class="links"><a href="https://maresdevops.github.io/sistema-piezas/" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/MaresDevOps/sistema-piezas" target="_blank" rel="noopener">Código →</a></div>
     </article>
-    <article class="card project">
+    <article class="card project reveal">
       <span class="badge">Sistema administrativo</span>
       <h3>Sistema Gym · Titanes</h3>
-      <p>Administración completa de gimnasio: miembros, membresías con vencimiento automático, visitas por día, gráficas de ingresos y exportación a Excel/PDF.</p>
-      <ul class="tech"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li><li>Chart.js</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/Sistema-Gym" target="_blank" rel="noopener">Código</a></div>
+      <p>Administración de gimnasio: miembros, membresías con vencimiento automático, visitas por día, gráficas de ingresos y exportación a Excel/PDF.</p>
+      <ul class="tech"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Chart.js</li></ul>
+      <div class="links"><a href="https://github.com/MaresDevOps/Sistema-Gym" target="_blank" rel="noopener">Código →</a></div>
     </article>
-    <article class="card project">
+    <article class="card project reveal">
       <span class="badge">App móvil</span>
       <h3>App-Fit</h3>
       <p>App de entrenamiento personalizado: eliges tu deporte y objetivo (volumen, definición, mantenimiento) y genera tu rutina diaria con seguimiento.</p>
       <ul class="tech"><li>React Native</li><li>Expo</li><li>TypeScript</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/App-Fit" target="_blank" rel="noopener">Código</a></div>
+      <div class="links"><a href="https://github.com/MaresDevOps/App-Fit" target="_blank" rel="noopener">Código →</a></div>
     </article>
-    <article class="card project">
-      <span class="badge">IoT + Escritorio</span>
-      <h3>Smart Parking System</h3>
-      <p>Sistema de estacionamiento inteligente con sensores Arduino, lectura de placas (OCR) por cámara, zonas, reservas y dashboard de estadísticas.</p>
-      <ul class="tech"><li>Java</li><li>Swing</li><li>Arduino</li><li>OCR</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/SmartParkingSystem" target="_blank" rel="noopener">Código</a></div>
-    </article>
-    <article class="card project">
-      <span class="badge">IA</span>
+    <article class="card project reveal">
+      <span class="badge">Inteligencia artificial</span>
       <h3>Centinela · Mantenimiento de flota con IA</h3>
-      <p>Agente de IA para monitorear el estado de unidades de una flota de transporte y anticipar mantenimientos.</p>
+      <p>Agente de IA para monitorear el estado de las unidades de una flota de transporte y anticipar mantenimientos.</p>
       <ul class="tech"><li>JavaScript</li><li>IA</li><li>HTML/CSS</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/Agente-IA-mantenimiento" target="_blank" rel="noopener">Código</a></div>
+      <div class="links"><a href="https://github.com/MaresDevOps/Agente-IA-mantenimiento" target="_blank" rel="noopener">Código →</a></div>
     </article>
-    <article class="card project">
+    <article class="card project reveal">
       <span class="badge">React</span>
       <h3>Dashboard de Misiones Espaciales</h3>
       <p>Aplicación React con rutas protegidas, consumo de API y cuenta regresiva de lanzamientos.</p>
       <ul class="tech"><li>React</li><li>Vite</li><li>Vercel</li></ul>
-      <div class="links"><a href="https://proyecto-final-six-swart.vercel.app" target="_blank" rel="noopener">Demo</a><a href="https://github.com/MaresDevOps/proyecto-final" target="_blank" rel="noopener">Código</a></div>
-    </article>
-    <article class="card project">
-      <span class="badge">UI</span>
-      <h3>NexGen Dashboard</h3>
-      <p>Panel administrativo con estilo glassmorphism, modo oscuro, animaciones y gráficas interactivas.</p>
-      <ul class="tech"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Chart.js</li></ul>
-      <div class="links"><a href="https://github.com/MaresDevOps/DashBoard-Inovador" target="_blank" rel="noopener">Código</a></div>
+      <div class="links"><a href="https://proyecto-final-six-swart.vercel.app" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/MaresDevOps/proyecto-final" target="_blank" rel="noopener">Código →</a></div>
     </article>
   </div>
+  <p class="more reveal"><a href="https://github.com/MaresDevOps?tab=repositories" target="_blank" rel="noopener">Ver todos los repositorios en GitHub →</a></p>
 </section>
 
 <section id="stack">
-  <h2>Tecnologías</h2>
-  <ul class="stack">
-    <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>React Native</li><li>Node.js</li><li>Tailwind CSS</li><li>PHP</li><li>Java</li><li>C</li><li>MySQL</li><li>PostgreSQL</li><li>Prisma</li><li>Firebase</li><li>Docker</li><li>AWS</li><li>Git / GitHub</li>
-  </ul>
-</section>
-
-<section id="contacto" class="contact">
-  <h2>¿Tienes un proyecto en mente?</h2>
-  <p class="lead">Cuéntame qué necesitas y te respondo con una propuesta y un presupuesto sin compromiso.</p>
-  <div class="cta">
-    <a class="btn" href="mailto:maresj1411@gmail.com?subject=Proyecto%20web">maresj1411@gmail.com</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/jorge-mares-212625414/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn ghost" href="https://github.com/MaresDevOps" target="_blank" rel="noopener">GitHub</a>
+  <p class="eyebrow reveal">04 · Tecnologías</p>
+  <h2 class="reveal">Stack técnico</h2>
+  <div class="grid four">
+    <div class="card stackcard reveal"><h3>Frontend</h3><ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Vite</li></ul></div>
+    <div class="card stackcard reveal"><h3>Backend</h3><ul><li>NestJS</li><li>Node.js</li><li>PHP</li><li>Socket.IO</li><li>Prisma / TypeORM</li></ul></div>
+    <div class="card stackcard reveal"><h3>Datos y móvil</h3><ul><li>PostgreSQL / PostGIS</li><li>MySQL</li><li>Redis</li><li>Kotlin (Android)</li><li>React Native</li></ul></div>
+    <div class="card stackcard reveal"><h3>Infraestructura</h3><ul><li>Docker</li><li>AWS</li><li>Linux</li><li>Git / GitHub</li><li>Asterisk (VoIP)</li></ul></div>
   </div>
 </section>
 
-<footer>© <span id="y"></span> Jorge Mares · Estudiante de Ingeniería en Desarrollo de Software · UT Tecámac</footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<section id="contacto" class="contact">
+  <div class="contact-box reveal">
+    <p class="eyebrow">05 · Contacto</p>
+    <h2>¿Tienes un proyecto en mente?</h2>
+    <p class="lead">Cuéntame qué necesitas y te respondo con una propuesta y un presupuesto sin compromiso.</p>
+    <div class="cta center">
+      <a class="btn" href="mailto:maresj1411@gmail.com?subject=Proyecto%20web">maresj1411@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/jorge-mares-212625414/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/MaresDevOps" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Jorge Mares · Ingeniería en Desarrollo de Software · UT Tecámac</footer>
+<script src="script.js"></script>
 </body>
 </html>
