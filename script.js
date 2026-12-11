@@ -76,19 +76,22 @@ document.querySelectorAll('.card').forEach(c => c.addEventListener('mousemove', 
   c.style.setProperty('--my', e.clientY - r.top + 'px');
 }));
 
-const shot = document.getElementById('shot');
-const thumbs = [...document.querySelectorAll('#thumbs button')];
-let current = 0, timer;
-const show = idx => {
-  current = idx;
-  thumbs.forEach((b, j) => b.classList.toggle('active', j === idx));
-  shot.classList.add('fade');
-  setTimeout(() => { shot.src = thumbs[idx].dataset.src; shot.alt = thumbs[idx].dataset.alt; shot.onload = () => shot.classList.remove('fade'); }, 250);
-};
-const auto = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => show((current + 1) % thumbs.length), 4000); };
-thumbs.forEach((b, j) => b.addEventListener('click', () => { show(j); auto(); }));
-thumbs.slice(1).forEach(b => { const img = new Image(); img.src = b.dataset.src; });
-auto();
+document.querySelectorAll('.showcase').forEach(showcase => {
+  const shot = showcase.querySelector('.shot');
+  const thumbs = [...showcase.querySelectorAll('.thumbs button')];
+  if (!shot || !thumbs.length) return;
+  let current = 0, timer;
+  const show = idx => {
+    current = idx;
+    thumbs.forEach((b, j) => b.classList.toggle('active', j === idx));
+    shot.classList.add('fade');
+    setTimeout(() => { shot.src = thumbs[idx].dataset.src; shot.alt = thumbs[idx].dataset.alt; shot.onload = () => shot.classList.remove('fade'); }, 250);
+  };
+  const auto = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => show((current + 1) % thumbs.length), 4000); };
+  thumbs.forEach((b, j) => b.addEventListener('click', () => { show(j); auto(); }));
+  thumbs.slice(1).forEach(b => { const img = new Image(); img.src = b.dataset.src; });
+  auto();
+});
 
 const links = [...document.querySelectorAll('.nav nav a:not(.btn)')];
 const spy = new IntersectionObserver(entries => {

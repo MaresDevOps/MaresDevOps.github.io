@@ -106,9 +106,34 @@
   <article class="showcase reveal">
     <div class="gallery">
       <div class="frame">
-        <img id="shot" src="assets/911/dashboard.webp" alt="Dashboard del Sistema 911" width="1280" height="720">
+        <img class="shot" src="assets/rutaclara/planeador.webp" alt="Planeador de rutas y mapa interactivo de RutaClara" width="1280" height="720">
       </div>
-      <div class="thumbs" id="thumbs">
+      <div class="thumbs">
+        <button class="active" data-src="assets/rutaclara/planeador.webp" data-alt="Planeador de rutas y mapa interactivo de RutaClara">Planeador</button>
+        <button data-src="assets/rutaclara/asistente.webp" data-alt="Asistente de operaciones con IA y escenarios ¿y si...? en RutaClara">Asistente IA</button>
+        <button data-src="assets/rutaclara/itinerario.webp" data-alt="Itinerario por unidad, alternativas evaluadas y reglas verificadas en RutaClara">Itinerario</button>
+        <button data-src="assets/rutaclara/multimodal.webp" data-alt="Módulo de carga multimodal internacional en RutaClara">Multimodal</button>
+      </div>
+    </div>
+    <div class="info">
+      <span class="badge">Hackatón Bécalos Traxión · IA + AWS</span>
+      <h3>RutaClara · Planeación de rutas con reglas e IA</h3>
+      <p>Plataforma para planear rutas de transporte de personal y envíos de carga multimodal (terrestre, ferroviaria, marítima y aérea). Un motor determinista agrupa paradas, compara combinaciones de flota y verifica reglas de capacidad, costo y tiempo a bordo sobre OpenStreetMap y OSRM, mientras un asistente con IA en AWS Lambda (Gemini 2.5 Flash con respaldo en Amazon Bedrock y DynamoDB) interpreta solicitudes y simula escenarios “¿y si…?”.</p>
+      <ul class="tech"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Leaflet</li><li>AWS Lambda</li><li>DynamoDB</li><li>Gemini / Bedrock</li></ul>
+      <div class="links">
+        <a class="btn small" href="https://maresdevops.github.io/rutaclara/" target="_blank" rel="noopener">Ver demo</a>
+        <a class="btn small ghost" href="https://github.com/MaresDevOps/rutaclara" target="_blank" rel="noopener">Código</a>
+      </div>
+      <p class="note">Prototipo de demostración con datos, ubicaciones y costos ficticios (Eje 1 · Hackatón Bécalos Traxión).</p>
+    </div>
+  </article>
+
+  <article class="showcase reveal">
+    <div class="gallery">
+      <div class="frame">
+        <img class="shot" src="assets/911/dashboard.webp" alt="Dashboard del Sistema 911" width="1280" height="720">
+      </div>
+      <div class="thumbs">
         <button class="active" data-src="assets/911/dashboard.webp" data-alt="Dashboard del Sistema 911">Dashboard</button>
         <button data-src="assets/911/mapa.webp" data-alt="Mapa táctico del Sistema 911">Mapa táctico</button>
         <button data-src="assets/911/unidades.webp" data-alt="Unidades en campo del Sistema 911">Unidades</button>
