@@ -43,9 +43,9 @@
       <a class="btn ghost" href="CV_Jorge_Arzate_Mares.pdf" download>Descargar CV</a>
     </div>
     <div class="stats reveal">
-      <div><b data-count="8">0</b><span>+ proyectos</span></div>
+      <div><b data-count="12">0</b><span>+ proyectos</span></div>
       <div><b data-count="20">0</b><span>+ tecnologías</span></div>
-      <div><b data-count="2">0</b><span>hackatones</span></div>
+      <div><b data-count="4">0</b><span>hackatones</span></div>
     </div>
   </div>
   <div class="hero-card reveal" id="tilt">
@@ -73,7 +73,7 @@
   <p class="eyebrow reveal">01 · Sobre mí</p>
   <h2 class="reveal">Software que resuelve problemas reales</h2>
   <div class="about">
-    <p class="reveal">Me enfoco en construir sistemas completos y funcionales, no solo pantallas. He desarrollado desde una plataforma de despacho de emergencias con llamadas en tiempo real hasta una solución para entregar resultados médicos de forma segura. He participado en 2 hackatones: Bécalos, con un agente de IA para el mantenimiento de flotas, y Nerdearla 2026, con EIRA.</p>
+    <p class="reveal">Me enfoco en construir sistemas completos y funcionales, no solo pantallas. He desarrollado desde una plataforma de despacho de emergencias con llamadas en tiempo real hasta una solución para entregar resultados médicos de forma segura. He participado en 4 hackatones: gané el 2.º lugar en el Hackatón Bécalos Traxión Tech Challenge con RutaClara, y también competí en Bécalos con Centinela, en Nerdearla 2026 con EIRA y en DevFest CDMX 2026 con Alerta Clara.</p>
     <p class="reveal">Me interesan los sistemas en tiempo real, la seguridad de datos y la infraestructura en la nube. Trabajo con buenas prácticas: control de versiones, roles y permisos, bitácoras auditables y despliegues reproducibles con Docker.</p>
     <ul class="facts reveal">
       <li><b>Formación</b>Ing. en Desarrollo de Software · UT Tecámac</li>
@@ -116,7 +116,7 @@
       </div>
     </div>
     <div class="info">
-      <span class="badge">Hackatón Bécalos Traxión · IA + AWS</span>
+      <span class="badge">🥈 2.º lugar · Hackatón Bécalos Traxión</span>
       <h3>RutaClara · Planeación de rutas con reglas e IA</h3>
       <p>Plataforma para planear rutas de transporte de personal y envíos de carga multimodal (terrestre, ferroviaria, marítima y aérea). Un motor determinista agrupa paradas, compara combinaciones de flota y verifica reglas de capacidad, costo y tiempo a bordo sobre OpenStreetMap y OSRM, mientras un asistente con IA en AWS Lambda (Gemini 2.5 Flash con respaldo en Amazon Bedrock y DynamoDB) interpreta solicitudes y simula escenarios “¿y si…?”.</p>
       <ul class="tech"><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Leaflet</li><li>AWS Lambda</li><li>DynamoDB</li><li>Gemini / Bedrock</li></ul>
@@ -156,6 +156,27 @@
   </article>
 
   <div class="grid two projects">
+    <article class="card project reveal">
+      <span class="badge">IA + seguridad · AWS</span>
+      <h3>HumanKey · Tu IA propone, tu llave humana decide</h3>
+      <p>Agentes de IA que compran dentro de límites que firmas con una tarjeta Tangem (EIP-712). Un guardián con Gemini detecta instrucciones escondidas (prompt injection) y audios con voz clonada; todo lo que sale del límite necesita un toque físico.</p>
+      <ul class="tech"><li>React</li><li>Node.js</li><li>AWS Lambda</li><li>DynamoDB</li><li>Gemini</li><li>WalletConnect</li></ul>
+      <div class="links"><a href="https://d152dfou0habul.cloudfront.net" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/MaresDevOps/humankey" target="_blank" rel="noopener">Código →</a></div>
+    </article>
+    <article class="card project reveal">
+      <span class="badge">DevFest CDMX 2026 · IA</span>
+      <h3>Alerta Clara · Reportes de emergencia con IA</h3>
+      <p>El ciudadano reporta por audio, foto o texto y Gemini clasifica el tipo y la urgencia, da instrucciones de seguridad y genera un folio. El operador ve los reportes por urgencia en un mapa en vivo. Demo con datos ficticios.</p>
+      <ul class="tech"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Gemini</li><li>Leaflet</li></ul>
+      <div class="links"><a href="https://alerta-clara.vercel.app" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/MaresDevOps/alerta-clara" target="_blank" rel="noopener">Código →</a></div>
+    </article>
+    <article class="card project reveal">
+      <span class="badge">Educación</span>
+      <h3>CodeZero · Programación desde 0</h3>
+      <p>Plataforma para un curso de programación desde cero: presentación interactiva, login de estudiante y profesor, evaluador de pseudocódigo y editor de diagramas de flujo.</p>
+      <ul class="tech"><li>JavaScript</li><li>HTML/CSS</li><li>Supabase</li></ul>
+      <div class="links"><a href="https://maresdevops.github.io/curso-programacion-desde-0/" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/MaresDevOps/curso-programacion-desde-0" target="_blank" rel="noopener">Código →</a></div>
+    </article>
     <article class="card project reveal">
       <span class="badge">Hackatón Nerdearla 2026</span>
       <h3>EIRA · Entrega segura de resultados médicos</h3>
